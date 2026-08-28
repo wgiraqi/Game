@@ -265,6 +265,17 @@
       height: 100%;
       pointer-events: none;
     }
+
+    /* تنسيق حاوية الإعلان السفلية */
+    .ad-container {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      max-width: 320px;
+      min-height: 50px;
+    }
   </style>
 </head>
 <body>
@@ -285,6 +296,20 @@
       </div>
       <div id="itemsList" class="items-list"></div>
     </div>
+  </div>
+
+  <!-- قسم الإعلان الأسفل -->
+  <div class="ad-container">
+    <script type="text/javascript">
+      atOptions = {
+        'key' : '7b6a8dee2f1ae055b1a067bd530ba2a8',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script type="text/javascript" src="https://www.highrevenueformat.com/7b6a8dee2f1ae055b1a067bd530ba2a8/invoke.js"></script>
   </div>
 
   <div id="winnerOverlay" class="winner-overlay">
@@ -667,4 +692,3 @@
   </script>
 </body>
 </html>
-
